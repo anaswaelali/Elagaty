@@ -9,7 +9,7 @@
 ⬇️ **[حمّل أحدث نسخة من صفحة الإصدارات](https://github.com/anaswaelali/Elagaty/releases/latest)**
 
 صفحة تعريف عربية بخطوات تثبيت مبسطة:
-https://muse.ai/s/ljty-sfh-lthmyl-xvxf6xgxz25xsxz0xt/O2kmgfZHA_-8_N1KNuM0Ob08KAelbnXyFWSJAbYkoBc
+https://anaswaelali.github.io/Elagaty/
 
 ## المزايا / Features
 
